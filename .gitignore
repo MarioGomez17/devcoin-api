@@ -1,0 +1,31 @@
+## .NET / Visual Studio / VS Code
+[Bb]in/
+[Oo]bj/
+[Ll]og/
+[Ll]ogs/
+*.user
+*.userosscache
+*.sln.docstates
+*.suo
+*.userprefs
+*.Publish.xml
+*.pubxml
+.vs/
+.vscode/
+*.nupkg
+*.snupkg
+*.tmp
+*.tmp_proj
+_ReSharper*/
+[Tt]est[Rr]esults/
+[Bb]uild[Ll]og.*
+
+## Secrets & local env
+.env
+.env.*
+!.env.example
+appsettings.Local.json
+secrets.json
+*.pfx
+*.pem
+*.key

@@ -1,0 +1,8 @@
+<Solution>
+  <Folder Name="/src/">
+    <Project Path="src/DevCoin.Api/DevCoin.Api.csproj" />
+    <Project Path="src/DevCoin.Application/DevCoin.Application.csproj" />
+    <Project Path="src/DevCoin.Domain/DevCoin.Domain.csproj" />
+    <Project Path="src/DevCoin.Infrastructure/DevCoin.Infrastructure.csproj" />
+  </Folder>
+</Solution>
